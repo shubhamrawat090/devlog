@@ -1,0 +1,12 @@
+{
+    "editor.quickSuggestions": {
+
+        "comments": "off",
+        "strings": "off",
+        "other": "off"
+    },
+    "github.copilot.chat.languageContext.typescript.enabled": false,
+    "editor.inlineSuggest.enabled": false,
+    // "editor.inlineSuggest.enabled": false,
+    // "editor.suggestOnTriggerCharacters": false
+}
